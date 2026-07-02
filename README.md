@@ -10,4 +10,4 @@ help you manage your AI video projects.
 ## Contributing
 
 Contributions are welcome! Feel free to open an issue or submit a pull
-request if you'd like to help imrove this project.
+request if you'd like to help improve this project.
